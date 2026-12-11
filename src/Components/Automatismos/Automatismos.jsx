@@ -23,7 +23,7 @@ const motores = [
     titulo: "Motores Blindados",
     descripcion: "Soluciones de transmisión para aplicaciones industriales.",
     imagen: "/imagenes/Motores/IMG-20211222-WA0089.jpg",
-    ruta: null
+    ruta: "/Automatismos/Blindados"
   },
   {
     id: "corredizos",

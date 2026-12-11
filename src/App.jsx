@@ -10,6 +10,7 @@ import Galeria from './Screens/Galeria/Galeria'
 
 import EquiposParalelos from './Screens/EquiposParalelos/EquiposParalelos'
 import EquiposSemiblindados from './Screens/EquiposSemiblindados/EquiposSemiblindados'
+import EquiposBlindados from './Screens/EquiposBlindados/EquiposBlindados'
 
 function App() {
   return (
@@ -25,6 +26,11 @@ function App() {
         <Route
           path="/Automatismos/Semiblindados"
           element={<EquiposSemiblindados />}
+        />
+
+        <Route
+          path="/Automatismos/Blindados"
+         element={<EquiposBlindados />}
         />
 
         {/* PÁGINAS PRINCIPALES */}
