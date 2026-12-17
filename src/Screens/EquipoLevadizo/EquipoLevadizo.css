@@ -1,0 +1,490 @@
+
+/* ==========================================
+   GRALTEC - EQUIPO LEVADIZO
+   ========================================== */
+
+.equipo-levadizo {
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  margin-top: 33.2px;
+  padding: 45px 6% 90px;
+  border-radius: 20px;
+  color: #183b61;
+}
+
+.equipo-levadizo *,
+.equipo-levadizo *::before,
+.equipo-levadizo *::after {
+  box-sizing: border-box;
+}
+
+
+/* ENCABEZADO */
+
+.levadizo__encabezado {
+  max-width: 1350px;
+  margin: 0 auto 45px;
+  padding: 55px 6%;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    110deg,
+    rgba(14, 43, 72, 0.96),
+    rgba(24, 59, 97, 0.88)
+  );
+
+  color: #ffffff;
+}
+
+.levadizo__encabezado-contenido {
+  max-width: 740px;
+}
+
+.levadizo__subtitulo {
+  display: block;
+  margin-bottom: 15px;
+  color: #bed8ef;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.levadizo__titulo {
+  margin: 0 0 18px;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.levadizo__introduccion {
+  margin: 0;
+  max-width: 600px;
+  color: #e5edf4;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+
+/* TÍTULOS GENERALES */
+
+.levadizo__seccion-titulo {
+  margin: 0 0 15px;
+  color: #183b61;
+  font-size: clamp(23px, 2.5vw, 30px);
+  font-weight: 700;
+}
+
+.levadizo__seccion-descripcion {
+  margin: 0 0 25px;
+  color: #626b75;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+/* PRODUCTO PRINCIPAL */
+
+.levadizo__producto {
+  max-width: 1350px;
+  margin: 0 auto 65px;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(0, 0.9fr);
+
+  gap: 0;
+
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.045);
+}
+
+
+/* IMAGEN PRINCIPAL */
+
+.levadizo__producto-imagen {
+  min-width: 0;
+  min-height: 520px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+  padding: 15px;
+}
+
+.levadizo__imagen-ampliar {
+  position: relative;
+
+  width: 100%;
+  min-height: 480px;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+
+  cursor: zoom-in;
+}
+
+.levadizo__imagen-principal {
+  display: block;
+  width: 100%;
+  /* max-width: 100%; */
+  height: 480px;
+
+  object-fit: contain;
+
+  transition: transform 0.35s ease;
+}
+
+.levadizo__zoom {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+
+  padding: 9px 15px;
+
+  background: rgba(24, 59, 97, 0.9);
+  color: #ffffff;
+
+  border-radius: 25px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* INFORMACIÓN DEL MOTOR */
+
+.levadizo__producto-info {
+  min-width: 0;
+  padding: 45px 42px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.levadizo__producto-etiqueta {
+  margin-bottom: 12px;
+  color: #265789;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.levadizo__producto-nombre {
+  margin: 0 0 18px;
+  color: #183b61;
+  font-size: clamp(32px, 3vw, 43px);
+}
+
+/* FICHA TÉCNICA */
+
+.levadizo__ficha {
+  width: 100%;
+  margin-bottom: 28px;
+}
+
+.levadizo__ficha-titulo {
+  margin: 0 0 20px;
+  color: #183b61;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.levadizo__especificaciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.levadizo__especificacion {
+  padding: 16px;
+
+  background-color: #f3f5f7;
+  border: 1px solid #e8edf1;
+  border-radius: 10px;
+}
+
+.levadizo__especificacion dt {
+  margin-bottom: 8px;
+  color: #626b75;
+  font-size: 16px;
+}
+
+.levadizo__especificacion dd {
+  margin: 0;
+  color: #183b61;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+/* BOTÓN DE CONSULTA */
+
+.levadizo__boton-consulta,
+.levadizo__cta-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 15px 25px;
+
+  background-color: #0a4f82;
+  border: 1px solid #0a4f82;
+  border-radius: 9px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.levadizo__boton-consulta:hover,
+.levadizo__cta-boton:hover {
+  background-color: #073b63;
+  transform: translateY(-2px);
+}
+
+
+/* GALERÍA */
+
+.levadizo__galeria {
+  max-width: 1350px;
+  margin: 0 auto 65px;
+}
+
+.levadizo__galeria-grilla {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.levadizo__galeria-item {
+  width: 100%;
+  height: 270px;
+  padding: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+
+  border: 2px solid transparent;
+  border-radius: 12px;
+
+  cursor: zoom-in;
+
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.levadizo__galeria-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.levadizo__galeria-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.10);
+}
+
+.levadizo__galeria-item.seleccionado {
+  border-color: #0a4f82;
+}
+
+
+/* CONSULTA FINAL */
+
+.levadizo__cta {
+  max-width: 1350px;
+  margin: 0 auto;
+
+  padding: 55px 25px;
+  text-align: center;
+
+  background: linear-gradient(
+    120deg,
+    #123b62,
+    #0a4f82
+  );
+
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+.levadizo__cta h2 {
+  margin: 0 0 15px;
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.levadizo__cta p {
+  margin: 0 auto 28px;
+  max-width: 600px;
+
+  color: #e2edf6;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.levadizo__cta-boton {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #0a4f82;
+}
+
+.levadizo__cta-boton:hover {
+  background-color: #e9f2fa;
+}
+
+
+/* IMAGEN PENDIENTE */
+
+.levadizo__imagen-pendiente {
+  display: flex;
+  width: 100%;
+  min-height: 480px;
+
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  padding: 24px;
+  color: #626b75;
+  font-size: 16px;
+}
+
+/* FOCO ACCESIBLE */
+
+.equipo-levadizo button:focus-visible,
+.equipo-levadizo a:focus-visible {
+  outline: 3px solid #499fdf;
+  outline-offset: 4px;
+}
+
+
+/* RESPONSIVE TABLETS */
+
+@media (max-width: 1000px) {
+
+  .levadizo__producto {
+    grid-template-columns: 1fr;
+  }
+
+  .levadizo__producto-imagen {
+    min-height: 400px;
+  }
+
+  .levadizo__producto-info {
+    padding: 35px;
+  }
+
+/* Evita cuatro miniaturas demasiado angostas en tablets */
+  .levadizo__galeria-grilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* RESPONSIVE CELULARES */
+
+@media (max-width: 650px) {
+
+  .equipo-levadizo {
+    padding: 25px 4% 65px;
+  }
+
+  .levadizo__encabezado {
+    padding: 40px 25px;
+    margin-bottom: 35px;
+  }
+
+  .levadizo__introduccion {
+    font-size: 15px;
+  }
+
+  .levadizo__producto-imagen {
+    min-height: 280px;
+    padding: 20px;
+  }
+
+  .levadizo__imagen-ampliar {
+    min-height: 260px;
+  }
+
+  .levadizo__imagen-principal {
+    height: 260px;
+  }
+
+  .levadizo__imagen-pendiente {
+    min-height: 260px;
+  }
+
+  .levadizo__producto-info {
+    padding: 27px 22px;
+  }
+
+  .levadizo__especificaciones {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .levadizo__especificacion {
+    padding: 12px;
+  }
+
+  .levadizo__especificacion dd {
+    font-size: 17px;
+  }
+
+  .levadizo__galeria-grilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .levadizo__galeria-item {
+    height: 165px;
+    padding: 12px;
+  }
+
+
+  .levadizo__cta {
+    padding: 40px 20px;
+  }
+
+}
+
+
+/* PANTALLAS MUY PEQUEÑAS */
+
+@media (max-width: 380px) {
+
+  .levadizo__galeria-grilla {
+    grid-template-columns: 1fr;
+  }
+
+}

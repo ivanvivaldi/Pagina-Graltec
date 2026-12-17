@@ -37,7 +37,7 @@ const motores = [
     titulo: "Equipo Levadizo",
     descripcion: "Sistemas de accionamiento para portones levadizos.",
     imagen: "/imagenes/Motores/levadizo.png",
-    ruta: null
+    ruta: "/Automatismos/Levadizos"
   }
 ]
 

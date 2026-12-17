@@ -11,7 +11,7 @@ const slides = [
   {
     titulo: "Motores Blindados",
     descripcion: "Confiabilidad y rendimiento para aplicaciones industriales.",
-    imagen: "/imagenes/Automatismos/Motorreductor Industrial Azul GRALTEC (2).jpg",
+    imagen: "/imagenes/Motores/TB500/GRALTEC_motor_azul_sin_cables.jpg",
   },
   {
     titulo: "Semiblindados",
@@ -26,7 +26,7 @@ const slides = [
   {
     titulo: "Equipos Levadizos",
     descripcion: "Sistemas de automatización para portones levadizos.",
-    imagen: "/imagenes/Automatismos/Actuador industrial con advertencia roja.png",
+    imagen: "/imagenes/Motores/levadizo/GRALTEC_motor_levadizo_kit_limpio.jpg",
   },
 ];
 
